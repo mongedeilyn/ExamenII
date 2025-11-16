@@ -1,26 +1,37 @@
-﻿body {
+﻿/* ESTILO GENERAL DEL BODY */
+body {
     margin: 0;
     padding: 0;
     background-color: floralwhite;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, sans-serif;
 }
 
+/* TITULOS */
 h2, p {
     margin: 10px;
+    text-align: center;
 }
 
+/* MENU */
 ul {
     list-style-type: none;
     margin: 0;
     padding: 0;
     background-color: #333333;
     display: flex;
+    width: 100%;
+    justify-content: center;
 }
 
     ul li a {
         display: block;
         color: white;
-        padding: 14px 16px;
+        padding: 14px 20px;
         text-decoration: none;
+        font-size: 16px;
     }
 
         ul li a:hover:not(.active) {
@@ -30,3 +41,37 @@ ul {
         ul li a.active {
             background-color: #04AA6D;
         }
+
+/* ============================== */
+/*      ESTILO PARA TABLAS        */
+/* ============================== */
+
+table, .GridView {
+    width: 80%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+    table th, .GridView th {
+        background-color: #007BFF;
+        color: white;
+        padding: 12px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    table td, .GridView td {
+        padding: 12px;
+        border: 1px solid #ddd;
+        text-align: center;
+    }
+
+    table tr:nth-child(even), .GridView tr:nth-child(even) {
+        background-color: #f2f2f2;
+    }
+
+    table tr:hover, .GridView tr:hover {
+        background-color: #e9e9e9;
+    }

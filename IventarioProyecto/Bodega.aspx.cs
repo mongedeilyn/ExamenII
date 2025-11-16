@@ -27,7 +27,7 @@ namespace IventarioProyecto
                 using (SqlDataReader rdr = cmd.ExecuteReader())
                 {
                     GridView1.DataSource = rdr;
-                    GridView1.DataBind();  // Bind Refresca el gridview
+                    GridView1.DataBind();  
                 }
             }
         }
